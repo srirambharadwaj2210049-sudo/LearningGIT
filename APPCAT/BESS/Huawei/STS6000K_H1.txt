@@ -1,2 +1,3 @@
 This is the APPCAT of STS6000K_H1.
 1)Gonna merge with sungrow
+2)Gonna merge Sungrow before PR approval
