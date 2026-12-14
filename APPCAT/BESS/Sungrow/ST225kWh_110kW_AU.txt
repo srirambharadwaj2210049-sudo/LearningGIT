@@ -1,0 +1,2 @@
+This is the APPCAT of ST225kWh_110kW_AU.
+1)Gonna commit this and merge after merging Huawei's.
