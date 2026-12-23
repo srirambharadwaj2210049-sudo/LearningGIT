@@ -1,3 +1,8 @@
 This is the APPCAT of STS6000K_H1.
 1)Gonna merge with sungrow
+<<<<<<< HEAD
 2)trying reset to sungrow branch
+=======
+2)Gonna merge Sungrow before PR approval..............
+2)Gonna merge Sungrow before PR approval
+>>>>>>> 3704cf145c0ad11b8ee4a0096643ccd738b10359
